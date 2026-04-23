@@ -1,0 +1,13 @@
+hospitalward\AddPatientFrame.class
+hospitalward\PatientManager.class
+hospitalward\RoomStatusFrame.class
+hospitalward\UpdatePatientFrame.class
+hospitalward\AdminFrame.class
+hospitalward\Patient.class
+hospitalward\ViewAllPatientsFrame.class
+hospitalward\DoctorFrame.class
+hospitalward\SearchPatientFrame.class
+hospitalward\Main.class
+hospitalward\UserManager.class
+hospitalward\DoctorNoteFrame.class
+hospitalward\LoginFrame.class
